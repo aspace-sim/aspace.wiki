@@ -1,6 +1,6 @@
 #Custom %z substitution for pennmush
 
-= Introduction =
+# Introduction
 
 This is a custom %z substitution i wrote for ST:F a long time ago, i think sometime around 2004, it was so we didn't have zone() function calls all throughout the aspace softcode and any other thing we might create such as basebots.
 
@@ -8,7 +8,7 @@ It alters the pennmush parse.c file, but is pretty much harmless, yes everyone h
 
 We used it right up to the end of ST:F around 2008/2009, last version ST:F was compiled against i believe was in the 1.8.0 sourcetree for PennMUSH.
 
-= Details =
+# Details
 
 What you want to do, is open up parse.c in something like 'vi' or 'nano', and make the following changes:
 
@@ -16,7 +16,7 @@ Somewhere around line 1043 you should see a 'case x' substition, right after the
 
 (Between the 'break;' and 'default:')
 
-{{{
+`
 case 'Z':
 		case 'z':
 		  /* BDV */
@@ -61,7 +61,7 @@ case 'Z':
 				  safe_dbref(Zone(Location(enactor)), buff, bp);
 				  break;
 		  }
-}}} 
+` 
 
 Once you have made that change, save, go back to the root directory, recompile and all that jazz, restart your game, and you should have:
 
