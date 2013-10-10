@@ -65,10 +65,10 @@ case 'z':
 
 Once you have made that change, save, go back to the root directory, recompile and all that jazz, restart your game, and you should have:
 
-`
+```
 %z (the zone dbref# of the room you are in)
 %z# (the same as above, just with a # cos that might make more sense to some people)
 %zs (the SDB# of the zone of the room you are in. This is the SDB# of the space-object you are on basically.)
 %zb (I created this one for our basebot system, it gets the dbref# of the basebot for the space-object you are on)
 %zn (The name of the zone you are in)
-`
+```
