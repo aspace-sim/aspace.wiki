@@ -16,8 +16,7 @@ Somewhere around line 1043 you should see a 'case x' substition, right after the
 
 (Between the 'break;' and 'default:')
 
-`
-case 'Z':
+`case 'Z':
 case 'z':
   /* BDV */
   /* giving the location does not violate security
