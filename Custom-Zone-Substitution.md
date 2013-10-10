@@ -16,50 +16,7 @@ Somewhere around line 1043 you should see a 'case x' substition, right after the
 
 (Between the 'break;' and 'default:')
 
-`case 'Z':
-case 'z':
-  /* BDV */
-  /* giving the location does not violate security
-   * since the object is the enactor */
-  nextc = **str;
-  if (!nextc) {
-    /* Give us the zone number and exit */
-			  safe_dbref(Zone(Location(enactor)), buff, bp);
-			  goto exit_sequence;
-		  }
-		  switch (nextc) {
-			  case 'b':
-			  case 'B':
-				(*str)++; /* two characters. move pointer */
-				  attrib = atr_get_noparent(Zone(Location(enactor)), "BOT");
-				  if (!attrib)
-					safe_str("#-1 NO BOT", buff, bp);
-				  else
-				  	safe_str(atr_value(attrib), buff, bp);
-				  break;
-			  case 'n':
-			  case 'N':
-				  (*str)++; /* two characters. move pointer*/
-				  safe_str(Name(Zone(Location(enactor))), buff, bp);
-				  break;
-			  case '#':
-				  (*str)++; /* two characters. move pointer */
-				  safe_dbref(Zone(Location(enactor)), buff, bp);
-				  break;
-			  case 's':
-			  case 'S':
-				  (*str)++; /* two characters. move pointer */
-				  attrib = atr_get_noparent(Zone(Location(enactor)), "SDB");
-				  if (!attrib)
-					safe_str("#-1 No SDB", buff, bp);
-				  else
-		    		 	safe_str(atr_value(attrib), buff, bp);
-				  break;
-			  default: 
-				  /* Give us the zone number and exit */
-				  safe_dbref(Zone(Location(enactor)), buff, bp);
-				  break;
-		  }`
+`this is code`
 
 Once you have made that change, save, go back to the root directory, recompile and all that jazz, restart your game, and you should have:
 
