@@ -16,7 +16,7 @@ Somewhere around line 1043 you should see a 'case x' substition, right after the
 
 (Between the 'break;' and 'default:')
 
-case 'Z':
+`case 'Z':
 case 'z':
   /* BDV */
   /* giving the location does not violate security
@@ -59,7 +59,7 @@ case 'z':
 				  /* Give us the zone number and exit */
 				  safe_dbref(Zone(Location(enactor)), buff, bp);
 				  break;
-		  }
+		  }`
 
 Once you have made that change, save, go back to the root directory, recompile and all that jazz, restart your game, and you should have:
 
