@@ -18,13 +18,13 @@ Somewhere around line 1043 you should see a 'case x' substition, right after the
 
 `
 case 'Z':
-		case 'z':
-		  /* BDV */
-		  /* giving the location does not violate security
-		   * since the object is the enactor */
-		  nextc = **str;
-		  if (!nextc) {
-			  /* Give us the zone number and exit */
+case 'z':
+  /* BDV */
+  /* giving the location does not violate security
+   * since the object is the enactor */
+  nextc = **str;
+  if (!nextc) {
+    /* Give us the zone number and exit */
 			  safe_dbref(Zone(Location(enactor)), buff, bp);
 			  goto exit_sequence;
 		  }
