@@ -15,8 +15,9 @@ What you want to do, is open up parse.c in something like 'vi' or 'nano', and ma
 Somewhere around line 1043 you should see a 'case x' substition, right after the 'break' for that one, you want to put the following:
 
 (Between the 'break;' and 'default:')
-(({
-`case 'Z':
+
+`
+case 'Z':
 case 'z':
   /* BDV */
   /* giving the location does not violate security
@@ -60,12 +61,14 @@ case 'z':
 				  safe_dbref(Zone(Location(enactor)), buff, bp);
 				  break;
 		  }
-}))
+`
 
 Once you have made that change, save, go back to the root directory, recompile and all that jazz, restart your game, and you should have:
 
+`
 %z (the zone dbref# of the room you are in)
 %z# (the same as above, just with a # cos that might make more sense to some people)
 %zs (the SDB# of the zone of the room you are in. This is the SDB# of the space-object you are on basically.)
 %zb (I created this one for our basebot system, it gets the dbref# of the basebot for the space-object you are on)
 %zn (The name of the zone you are in)
+`
