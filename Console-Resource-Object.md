@@ -1,5 +1,3 @@
-## Console Resource Object
-
 This is the console resource object. 
 
 dbref 12 on a stock aspace db.
