@@ -7,7 +7,9 @@ Once that is all done, re-run the pennmush 'configure' script and recompile.
 Aspace releases no longer come with a stock db, the wiki page has all the necessary stuff you need to create your own DB (a part from classes)
 Functions:
 
-consolemsg(<sdb>,<list of modes>,<message to send>) - Sends messageto all consoles in the modes listed on the spaceobject with sdbnum of sdb.
+```consolemsg(<sdb>,<list of modes>,<message to send>)``` 
+
+Sends messageto all consoles in the modes listed on the spaceobject with sdbnum of sdb.
 
 Features:
 
