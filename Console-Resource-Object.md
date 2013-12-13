@@ -6,8 +6,6 @@ dbref 12 on a stock aspace db.
 
 ```
 @create $Resource
-@link $Resource = #0
-@chzone $Resource = #10
 @set $Resource = WIZARD
 @set $Resource = SAFE
 @set $Resource = NO_COMMAND
