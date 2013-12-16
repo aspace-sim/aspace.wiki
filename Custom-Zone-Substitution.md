@@ -59,6 +59,7 @@ case 'z':
 				  safe_dbref(Zone(Location(enactor)), buff, bp);
 				  break;
 		  }
+break;
 ```
 
 Once you have made that change, save, go back to the root directory, recompile and all that jazz, restart your game, and you should have:
