@@ -1,9 +1,5 @@
 Installation:
 
-* test
-* test2
-* test3
-
 Download the latest tarball (it only contains what was in SVN) into the penn root directory and extract it, it will put all necessary hdr and .c files for aspace into their respective directories.
 Then follow the wiki entries for changing the Makefile.in and local.dst/local.c file.
 Once that is all done, re-run the pennmush 'configure' script and recompile.
