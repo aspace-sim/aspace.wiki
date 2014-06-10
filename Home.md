@@ -2,10 +2,10 @@
 
 ASpace takes several steps to install, however it is all pretty simple.
 
-Step 1: Download the master zip copy of aspace from here: [Download Aspace](https://github.com/ray73864/aspace/archive/master.zip)
-Step 2: Update the PennMUSH src/Makefile.in file following these instructions: [Updating Penn Makefile](https://github.com/ray73864/aspace/wiki/Updating-Penn-Makefile)
-Step 3: Update the PennMUSH src/local.dst file following these instructions: [Updating local.dst](https://github.com/ray73864/aspace/wiki/local.dst-changes)
-Step 4: Compile PennMUSH the standard way.
+* Step 1: Download the master zip copy of aspace from here: [Download Aspace](https://github.com/ray73864/aspace/archive/master.zip)
+* Step 2: Update the PennMUSH src/Makefile.in file following these instructions: [Updating Penn Makefile](https://github.com/ray73864/aspace/wiki/Updating-Penn-Makefile)
+* Step 3: Update the PennMUSH src/local.dst file following these instructions: [Updating local.dst](https://github.com/ray73864/aspace/wiki/local.dst-changes)
+* Step 4: Compile PennMUSH the standard way.
 
 Once those 4 steps are complete, you should be able to start up your game and type in 'th sdb(e)' as a wizard.
 
