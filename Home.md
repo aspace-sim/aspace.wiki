@@ -15,13 +15,13 @@ If it returns a function not found error then you haven't installed the aspace h
 
 Once the hardcode is in place and running, softcode comes next, it's best to have a 'Space' wizard for all this stuff as it makes things a little bit easier.
 
-Step 1: Create a 'Space-Log' channel!!! (This step is very important)
-Step 2: @dig a 'Space' room, this is where all the 'out in space' space-objects will live.
-Step 3: Install the Admin Space Commands Object found here: [Admin Space Commands](https://github.com/ray73864/aspace/wiki/Admin-Space-Commands)
-Step 4: Install the Console Resource Object found here: [Console Resource Object](https://github.com/ray73864/aspace/wiki/Console-Resource-Object)
-Step 5: Install the Console Parent Object found here: [Console Parent Object](https://github.com/ray73864/aspace/wiki/Console-Parent-Object)
-Step 6: Install the Inactive Console object found here: [Inactive Console](https://github.com/ray73864/aspace/wiki/Inactive-Console)
-Step 7: Install the rest of the console objects, these can be done in any order:
+* Step 1: Create a 'Space-Log' channel!!! (This step is very important)
+* Step 2: @dig a 'Space' room, this is where all the 'out in space' space-objects will live.
+* Step 3: Install the Admin Space Commands Object found here: [Admin Space Commands](https://github.com/ray73864/aspace/wiki/Admin-Space-Commands)
+* Step 4: Install the Console Resource Object found here: [Console Resource Object](https://github.com/ray73864/aspace/wiki/Console-Resource-Object)
+* Step 5: Install the Console Parent Object found here: [Console Parent Object](https://github.com/ray73864/aspace/wiki/Console-Parent-Object)
+* Step 6: Install the Inactive Console object found here: [Inactive Console](https://github.com/ray73864/aspace/wiki/Inactive-Console)
+* Step 7: Install the rest of the console objects, these can be done in any order:
 [Communications Console](https://github.com/ray73864/aspace/wiki/Communications-Console)
 [Damage Console](https://github.com/ray73864/aspace/wiki/Damage-Console)
 [Engineering Console](https://github.com/ray73864/aspace/wiki/Engineering-Console)
