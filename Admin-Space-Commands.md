@@ -50,3 +50,11 @@ Original Dbref: \#10
 &LOAD_ZONES Wizard Zone=$@space/loadall:@space/load;@space/consoles
 @set Wizard Zone/STARTUP=no_command
 ```
+
+Updated @space/makecon command.
+Stand inside a room of a space object, type @space/makecon <name>. It does the rest.
+You must be Wiz/Roy for it to work. Set INACTIVE_CONSOLE attribute on the global to point to your $inactive console.
+
+```
+&CMD_MAKECON Wizard Zone=$@space/makecon *:@assert orflags(%#,rW)=@nspemit %#=[ansi(r,Permission denied.)];@assert [and(hastype(%l,R),orflags(setr(zone,zone(%l)),+),setr(sdb,default(%q<zone>/SDB,0)))]=@nspemit %#=[ansi(r,You need to be standing in a room @zoned to a space object for this to work.)];@assert isdbref(setr(console,create(secure(%0))))=@nspemit %#=[ansi(r,Error creating console. Notify a Wizard.)];@nspemit %#=[ansi(c,Console%b[ansi(hc,name(%q<console>))]%(%q<console>%)%bcreated for%b[ansi(hw,name(%q<zone>))].)][tel(%q<console>,%l)][attrib_set(%q<zone>/CONSOLES,[setunion(get(%q<zone>/CONSOLES),%q<console>)])][set(%q<console>,WIZARD SAFE NO_COMMAND MONITOR)][link(%q<console>,%l)][lock(%q<console>,%q<console)][lock(%q<console>/USE,%q<object)][attrib_set(%q<console>/SHIP,%q<zone>)][attrib_set(%q<console>/SDB,%q<sdb>)][attrib_set(%q<console>/MODES,command communications engineering helm inactive monitor navigation off operations science security tactical transporter weapons damage fighter)][set(%q<console>/NAME,[secure(%0)])][parent(%q<console>,v(INACTIVE_PARENT))]
+```
