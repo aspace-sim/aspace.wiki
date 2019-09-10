@@ -43,7 +43,7 @@ We use something like this on ATS:
 ```
 @@ Space Borders (#28)
 @create Space Borders
-@STARTUP Space Borders=th null(iter(lattr(%!/BORDER_*),border(add,after(%i0,_),extract(setr(0,xget(%!,%i0)),2,1,|),extract(%q0,7,1,|),extract(%q0,3,1,|),extract(%q0,4,1,|),extract(%q0,5,1,|),extract(%q0,6,1,|))))
+@STARTUP Space Borders=th null(null(iter(lattr(%!/BORDER_*),border(add,after(%i0,_),extract(setr(0,xget(%!,%i0)),2,1,|),extract(%q0,3,1,|),extract(%q0,4,1,|),extract(%q0,5,1,|),extract(%q0,6,1,|),extract(%q0,6,1,|))))
 &BORDER_1 Space Borders=1|Orion|1|5.0|-29029404898208.9|23759581431.5|-419649470139.9
 &BORDER_2 Space Borders=2|Pryan|1|5.0|-29383643878458.9|-226930061139.9|-107078217748.7
 &BORDER_3 Space Borders=3|Bajoran|1|5.0|-28776689375154.8|684090738200.5|-139163248952.8
