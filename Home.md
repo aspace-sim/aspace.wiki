@@ -7,6 +7,8 @@ ASpace takes several steps to install, however it is all pretty simple.
 * Step 3: Update the PennMUSH src/local.dst file following these instructions: [Updating local.dst](https://github.com/aspace-sim/aspace/wiki/local.dst-changes)
 * Step 4: Compile PennMUSH the standard way.
 
+NOTE:  These steps are for a clean from tarball/from git PennMUSH src tree.  If you've already compiled you will have to either edit src/local.c instead OR rm src/local.c, whichever is appropriate for your case.  src/local.c is cp'd from src/local.dst on the first compile ONLY (at least as of PennMUSH 1.8.8p0).  In either case you MUST re-run ./configure after editing src/Makefile.in and local.dst/local.c in order to get the Makefile.in changes included.
+
 Once those 4 steps are complete, you should be able to start up your game and type in 'th sdb(e)' as a wizard.
 
 If it comes back with the number 1 (the first available SDB#) then you should be all set to install the softcode.
