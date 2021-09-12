@@ -52,6 +52,8 @@ You will also likely want the Basic Ship Spec, found here: https://github.com/as
 
 And the Spec Viewer found here: https://github.com/aspace-sim/aspace/wiki/Aspace-Spec-Viewer
 
+Also check out Yarb's Crib Sheet for a <possibly outdated> list of what sdb does: https://github.com/aspace-sim/aspace/wiki/Yarb's-Crib-Sheet
+
 Once you have used @space/makeship it should report everything as being fine, you can test that by joining the Space-Log channel, doing an @space/load and you shouldn't see any errors on the channel, if you do, then something went wrong.
 
 I'm not a spec wizard, never have been, have zero idea how to make even a basic ship spec, the one included here is one that a wizard did on the server i used to run (Star Trek: Foundations MUSH). I've done my best to ensure it loads fine, but errors can happen.
